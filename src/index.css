@@ -1,0 +1,159 @@
+@import "tailwindcss";
+
+@theme {
+  --color-surface: #faf9f6;
+  --color-surface-dim: #dbdad7;
+  --color-surface-bright: #faf9f6;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f4f3f0;
+  --color-surface-container: #efeeeb;
+  --color-surface-container-high: #e9e8e5;
+  --color-surface-container-highest: #e3e2e0;
+  --color-on-surface: #1a1c1a;
+  --color-on-surface-variant: #45483c;
+  --color-inverse-surface: #2f312f;
+  --color-inverse-on-surface: #f2f1ee;
+  --color-outline: #75796b;
+  --color-outline-variant: #c5c8b8;
+  --color-surface-tint: #50652a;
+  --color-primary: #3e5219;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #556b2f;
+  --color-on-primary-container: #d0eba1;
+  --color-inverse-primary: #b6d088;
+  --color-secondary: #50606f;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #d1e1f4;
+  --color-on-secondary-container: #556474;
+  --color-tertiary: #735c00;
+  --color-on-tertiary: #ffffff;
+  --color-tertiary-container: #cba72f;
+  --color-on-tertiary-container: #4e3d00;
+  --color-error: #ba1a1a;
+  --color-on-error: #ffffff;
+  --color-error-container: #ffdad6;
+  --color-on-error-container: #93000a;
+  --color-primary-fixed: #d2eca2;
+  --color-primary-fixed-dim: #b6d088;
+  --color-on-primary-fixed: #131f00;
+  --color-on-primary-fixed-variant: #394d14;
+  --color-secondary-fixed: #d4e4f6;
+  --color-secondary-fixed-dim: #b8c8da;
+  --color-on-secondary-fixed: #0d1d2a;
+  --color-on-secondary-fixed-variant: #394857;
+  --color-tertiary-fixed: #ffe088;
+  --color-tertiary-fixed-dim: #e9c349;
+  --color-on-tertiary-fixed: #241a00;
+  --color-on-tertiary-fixed-variant: #574500;
+  --color-background: #faf9f6;
+  --color-on-background: #1a1c1a;
+  --color-surface-variant: #e3e2e0;
+
+  --font-liturgical: "EB Garamond", serif;
+  --font-reading: "Source Serif 4", serif;
+  --font-body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+@layer base {
+  html, body {
+    width: 100%;
+    min-height: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: #faf9f6;
+    color: #1a1c1a;
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    overscroll-behavior-y: none;
+  }
+
+  .pb-safe {
+    padding-bottom: env(safe-area-inset-bottom, 16px);
+  }
+  .pt-safe {
+    padding-top: env(safe-area-inset-top, 0px);
+  }
+}
+
+.font-liturgical-display {
+  font-family: var(--font-liturgical);
+  font-size: 34px;
+  line-height: 42px;
+  letter-spacing: -0.02em;
+  font-weight: 500;
+}
+
+.font-liturgical-h1 {
+  font-family: var(--font-liturgical);
+  font-size: 28px;
+  line-height: 36px;
+  font-weight: 500;
+}
+
+.font-liturgical-h1-mobile {
+  font-family: var(--font-liturgical);
+  font-size: 24px;
+  line-height: 32px;
+  font-weight: 500;
+}
+
+.font-body-reading {
+  font-family: var(--font-reading);
+  font-size: 18px;
+  line-height: 28px;
+  font-weight: 400;
+}
+
+.font-body-ai {
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+}
+
+.font-label-caps {
+  font-family: var(--font-body);
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 0.08em;
+  font-weight: 600;
+}
+
+.font-button-text {
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 20px;
+  font-weight: 500;
+}
+
+/* Hide scrollbar for clean mobile oratory feel */
+::-webkit-scrollbar {
+  display: none;
+}
+
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Meditative paper texture */
+.paper-texture {
+  background-image: radial-gradient(rgba(85, 107, 47, 0.04) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+/* Pulse breathe animation for meditation */
+@keyframes breathePulse {
+  0%, 100% {
+    transform: scale(0.94);
+    opacity: 0.8;
+  }
+  50% {
+    transform: scale(1.08);
+    opacity: 1;
+  }
+}
+
+.animate-breathe {
+  animation: breathePulse 6s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+}

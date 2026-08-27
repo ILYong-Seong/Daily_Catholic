@@ -1,0 +1,6 @@
+{
+  "name": "AI Catholic Daily Companion",
+  "description": "A digital oratory providing personalized Catholic daily 5-minute spiritual journeys (Gospel, Lectio Divina, Reflection, Prayer, Intentions), Evening Examen, and Catholic AI Spiritual Guide with sacramental guardrails.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
